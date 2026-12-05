@@ -1019,3 +1019,261 @@ padding-top: 20px;
     line-height: 1.8;
     text-align: center;
 }
+
+/* Homepage Tablet Responsive */
+
+@media (max-width: 1024px){
+    .hero{
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 40px 4%;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px,5vw,60px);
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .home-product-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+
+    }
+
+    .home-story {
+        gap: 30px;
+        padding: 60px 4%;
+    }
+
+    .home-story-image img {
+        height: 350px;
+
+    }
+}
+
+/* Homepage Mobile Responsive */
+
+@media (max-width: 768px){
+    .site-header {
+        flex-direction: column;
+        padding: 18px 15px;
+        gap: 15px;
+    }
+
+    .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .site-nav a {
+        font-size: 13px;
+
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 20px;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px,10vw,58px);
+        line-height: 1;
+    }
+
+    .hero-content > p:not(.home-label){
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-buttons .button, .hero-buttons .secondary-button {
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 350px;
+    }
+
+    .home-highlights {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 35px 20px;
+    }
+
+    .highlight-item {
+        padding: 15px 10px;
+    }
+
+    .home-products {
+        padding: 50px 20px;
+    }
+
+    .home-section-heading {
+        margin-bottom: 30px;
+
+    }
+
+    .home-section-heading h2 {
+        font-size: 38px;
+    }
+
+    .home-product-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .home-product-card {
+        width: 100%;
+    }
+
+    .home-product-image img {
+        max-height: 350px;
+    }
+
+    .home-shop-link {
+        margin-top: 30px;
+    }
+
+    .home-story {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 50px 20px;
+    }
+
+    .home-story-image {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .home-story-image img {
+        height: 300px;
+    }
+
+    .home-story-content {
+        text-align: center;
+    }
+
+    .home-story-content h2 {
+        font-size: 38px;
+    }
+
+    .home-message {
+        padding: 60px 20px;
+    }
+
+    .home-message h2 {
+        font-size: clamp(32px,8vw,45px);
+        line-height: 1.1;
+    }
+
+    .home-message > p:not(.home-label){
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto 25px;
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: center;
+    }
+
+    .home-message .button {
+        display: inline-block;
+
+    }
+
+    .site-footer {
+        padding: 25px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Small mobile devices homepage */
+
+@media (max-width: 480px){
+    .logo{
+        font-size: 21px;
+    }
+    .site-nav {
+        gap: 12px;
+    }
+
+    .site-nav a {
+        font-size: 12px
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .button, .hero-buttons .secondary-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .home-products {
+        padding: 40px 15px;
+    }
+
+    .home-section-heading h2 {
+        font-size: 32px;
+    }
+
+    .home-product-info h3 {
+        font-size: 18px;
+    }
+
+    .home-product-image {
+        padding: 15px;
+    }
+
+    .home-story {
+        padding: 14px 15px;
+
+    }
+
+    .home-story-content h2 {
+        font-size: 32px;
+    }
+
+    .home-story-image img {
+        height: 250px;
+    }
+
+    .home-message {
+        padding: 50px 15px;
+    }
+
+    .home-message h2 {
+        font-size: 32px;
+    }
+}
